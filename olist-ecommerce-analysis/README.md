@@ -23,13 +23,16 @@ and customer retention patterns.
 ---
 
 ## Project Structure
+
+```text
 olist-ecommerce-analysis/
 │
-├── sql/                  # 6 MySQL analytical queries
-├── excel/                # Excel analytical workbook
-├── powerbi/              # Power BI dashboard (.pbix)
-├── screenshots/          # Dashboard page previews
+├── sql/            # 6 MySQL analytical queries
+├── excel/          # Excel analytical workbook
+├── powerbi/        # Power BI dashboard (.pbix)
+├── screenshots/    # Dashboard page previews
 └── README.md
+```
 
 ---
 
